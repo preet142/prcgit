@@ -1,0 +1,4 @@
+<?php  
+echo "practice git";
+
+?>
